@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "India", "iso2": "IN" },
+  { "id": 2, "name": "Pakistan", "iso2": "PK" },
+  { "id": 3, "name": "Nepal", "iso2": "NP" }
+]

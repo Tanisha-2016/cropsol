@@ -1,0 +1,17 @@
+{
+  "IN": [
+    "Maharashtra",
+    "Gujarat",
+    "Punjab",
+    "Rajasthan"
+  ],
+  "PK": [
+    "Sindh",
+    "Punjab",
+    "Balochistan"
+  ],
+  "NP": [
+    "Bagmati",
+    "Gandaki"
+  ]
+}
